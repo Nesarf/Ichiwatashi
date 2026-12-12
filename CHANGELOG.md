@@ -4,20 +4,20 @@ Version boundaries are the git tags; the date after each version is the tag's cr
 below is traceable to a commit message — where a release carried more work than a list can hold, the
 entries are grouped by subject and say so.
 
-## Unreleased
+## v0.4.2 — 2026-11-27
 
 ### Changed
 
-- **The CI matrix stops claiming platforms it cannot run.** Python 3.9 is gone from the ubuntu cell
-  (the runner no longer offers it) and macOS is gone entirely — its jobs were cancelled three runs in a
-  row, so a green matrix would have been a statement about nothing.
-- **`pixelate` is documented in the README**, which the 0.4.x releases never did. A command that exists
-  and is undescribed reads as unsupported.
+- **`pixelate` is documented in the README**, which the 0.4.0 and 0.4.1 releases never did. A command
+  that exists and is undescribed reads as unsupported.
+- **Python 3.9 is gone from the ubuntu matrix cell** (the runner no longer offers it) and macOS is gone
+  entirely — its jobs were cancelled three runs in a row, so a green matrix would have been a statement
+  about nothing.
 
 ### Added
 
-- **`MAP.md`: the engineering map.** The next person can read the shape of the repository instead of
-  reconstructing it, and each entry carries the measured size of what it maps.
+- **`MAP.md`: the engineering map**, with the measured size of each entry in its own section. The next
+  person reads the shape of the repository instead of reconstructing it.
 
 ## v0.4.1 — 2026-10-24
 
